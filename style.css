@@ -1,0 +1,118 @@
+body{
+    text-align: center;
+    background: linear-gradient(to top, #677D6A, #40534C);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: cursive;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    padding: 5% auto;
+    margin-top: 130px;
+    margin-left: 260px;
+}
+.container{
+    width: 500px;
+    height: 500px;
+    margin-top: 30px;
+    background-color: #1f3636;
+    padding: 20px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.display{
+    height: 330px;
+    margin-top: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    animation: bor 3s infinite;
+}
+.line{
+    width: 500px;
+    height: 480px;
+    margin-top: 30px;
+    background-color: #1f3636;
+    border-radius: 20px;
+    padding: 30px;
+}
+@keyframes bor {
+    0%, 100% {
+        border: 8px solid #759679;
+    }
+    30%, 80% {
+        border: 8px solid #94a897;
+    }
+}
+.container:hover, .line:hover{
+    transform: scale(1.2); 
+    transition: transform 0.3s ease;
+}
+input{
+    width: 80%;
+    margin-top: 5%;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: cursive;
+}
+button{
+    width: 50%;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #759679;
+    color: #1A3636;
+    border: none;
+    cursor: pointer;
+    margin-top: 15%;
+    font-family: sans-serif;
+    font-style: bold;
+}
+button:hover{
+    background-color: #5e8162;
+    transform: translateY(-5px);
+}
+/* .just{
+    padding: 5% auto;
+    margin-top: 130px;
+    margin-left: 260px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px
+} */
+h1{
+    display: inline-block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #dee6df;
+    margin-top: 40px;
+}
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #dee6df;
+}
+p{
+    color: #b2b9b3;
+    margin: 8% auto;
+}
+.description{
+    display: inline-block;
+    margin: 5% auto;
+}
+.emoji {
+    display: inline-block;
+    font-size: 30px;
+    animation: jump 2s infinite;
+}
+@keyframes jump {
+    0%, 100%{
+        /* transform: translateY(3px); */
+        transform: scale(1.0); 
+        transition: transform 0.3s ease;
+    }
+    50%{
+        /* transform: translateY(-15px); */
+        transform: scale(1.2); 
+        transition: transform 0.3s ease;
+    }
+}
